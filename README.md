@@ -10,10 +10,13 @@ todo documentado para que se pueda levantar sin preguntarme nada.
 ![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-## Mi proyecto final
+## Mis proyectos
 
-**JumperNET** — red de anonimización de 3 saltos: entrada SOCKS5, nodos en Docker y panel
-en React. [Ver la web](https://fmuelab.github.io/jumperNET-v2/) · [Código](https://github.com/fmuelab/jumperNET-v2)
+| Proyecto | Qué es | Enlaces |
+|---|---|---|
+| **JumperNET** | Mi proyecto final: red de anonimización de 3 saltos con entrada SOCKS5, nodos en Docker y panel en React. | [Web](https://fmuelab.github.io/jumperNET-v2/) · [Código](https://github.com/fmuelab/jumperNET-v2) |
+
+Aquí voy añadiendo lo que monte en 2º de ASIR (servidores, redes y webs pequeñas).
 
 ## Contacto
 
